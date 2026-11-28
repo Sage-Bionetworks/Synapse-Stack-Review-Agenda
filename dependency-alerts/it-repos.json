@@ -4,7 +4,6 @@
   "Sage-Bionetworks-IT/lambda-ebs-cleanup",
   "Sage-Bionetworks-IT/lambda-template",
   "Sage-Bionetworks-IT/cfn-cr-sc-actions-provider",
-  "Sage-Bionetworks-IT/cfn-macro-ssm-param",
   "Sage-Bionetworks-IT/lambda-send-budget-alert",
   "Sage-Bionetworks-IT/cfn-s3objects-macro",
   "Sage-Bionetworks-IT/cfn-cr-alb-rule",
